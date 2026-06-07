@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "216856302460",
+    "project_id": "fdsdfsd-2cd81",
+    "storage_bucket": "fdsdfsd-2cd81.firebasestorage.app",
+    "database_url": "https://fdsdfsd-2cd81-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216856302460:android:a4a84d4d5f53ce5c44caf9",
+        "android_client_info": {
+          "package_name": "com.aistudio.tikkobd.stream.fxywrk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPgJCgemvhD2BcGcujTmHU_mh4EiU13pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

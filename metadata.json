@@ -1,0 +1,6 @@
+{
+  "name": "Tikko BD",
+  "description": "Tikko BD is a modern social platform for live streaming, voice chat rooms, PK battles, virtual gifting, and social community interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

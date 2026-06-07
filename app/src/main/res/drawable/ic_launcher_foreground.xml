@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sophisticated Neon Magenta Streaming Camera Base -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M28,34 h38 c4,0 7,3 7,7 v24 c0,4 -3,7 -7,7 H28 c-4,0 -7,-3 -7,-7 V41 c0,-4 3,-7 7,-7 Z" />
+    
+    <!-- Camera Side Aperture Cone -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M76,43 L91,33 v42 L76,65 Z" />
+    
+    <!-- Glowing Neon Blue Creative Social Lens Feed -->
+    <path
+        android:fillColor="#33A1FD"
+        android:pathData="M47,53 m-9,0 a9,9 0 1,1 18,0 a9,9 0 1,1 -18,0" />
+    
+    <!-- Premium Sparkle Star -->
+    <path
+        android:fillColor="#FFFFB900"
+        android:pathData="M47,38 L49,42 l4,1 l-3,3 l1,4 l-4,-2 l-4,2 l1,-4l-3,-3 l4,-1 Z" />
+</vector>
